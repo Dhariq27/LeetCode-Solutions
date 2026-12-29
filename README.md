@@ -15,8 +15,13 @@ My daily DSA and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
 <!---LeetCode Topics End-->
