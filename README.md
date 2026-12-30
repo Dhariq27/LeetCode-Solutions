@@ -7,6 +7,7 @@ My daily DSA and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [1925-count-square-sum-triples](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/1925-count-square-sum-triples/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -24,4 +25,8 @@ My daily DSA and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1925-count-square-sum-triples](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/1925-count-square-sum-triples/) | Easy |
 <!---LeetCode Topics End-->
