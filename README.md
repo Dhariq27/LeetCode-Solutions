@@ -8,6 +8,7 @@ My daily DSA and LeetCode solutions
 | ------- | ------- |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [1925-count-square-sum-triples](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/1925-count-square-sum-triples/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -29,4 +30,8 @@ My daily DSA and LeetCode solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1925-count-square-sum-triples](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/1925-count-square-sum-triples/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/Dhariq27/LeetCode-Solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->
